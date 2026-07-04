@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">SIPEKAN</string>
+    <string name="title_activity_main">SIPEKAN</string>
+    <string name="package_name">com.sipekan.app</string>
+    <string name="custom_url_scheme">com.sipekan.app</string>
+</resources>
